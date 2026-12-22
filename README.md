@@ -1,4 +1,4 @@
-<!-- Hamraah | Syeda Eeman Zahra | 242762 | BSCS-V-C -->
+<!-- Hamraah – AI Road Companion | CS-301L Full Stack Web Development Lab – Final Project -->
 
 # Hamraah – AI Road Companion
 
@@ -6,7 +6,6 @@
 
 **Rescue · Prevent · Protect.**
 
-> Hamraah | Syeda Eeman Zahra | 242762 | BSCS-V-C
 > CS-301L Full Stack Web Development Lab – Final Project
 
 Hamraah is an on-demand fuel and roadside-assistance platform for Islamabad and Rawalpindi. When a car or bike
