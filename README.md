@@ -1,4 +1,4 @@
-<!-- Hamraah | Syeda Eeman Zahra | 242762 | BSCS-V-C -->
+<!-- Hamraah | Mushahid Hussain  BSCS-V-C -->
 
 # Hamraah – AI Road Companion
 
