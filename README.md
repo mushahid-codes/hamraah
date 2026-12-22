@@ -2,7 +2,7 @@
 
 # Hamraah – AI Road Companion
 
-[![CI](https://github.com/eemanzahra2005-hash/hamraah/actions/workflows/ci.yml/badge.svg)](https://github.com/eemanzahra2005-hash/hamraah/actions/workflows/ci.yml)
+[![CI](https://github.com/mushahid-codes/hamraah/actions/workflows/ci.yml/badge.svg)](https://github.com/mushahid-codes/hamraah/actions/workflows/ci.yml)
 
 **Rescue · Prevent · Protect.**
 
